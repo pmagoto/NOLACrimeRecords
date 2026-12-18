@@ -1,0 +1,11 @@
+# PDF source files
+pdfs/
+
+# macOS Finder metadata
+.DS_Store
+
+# Images
+*.jpg
+*.jpeg
+*.JPG
+*.JPEG
