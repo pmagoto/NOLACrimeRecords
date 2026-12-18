@@ -14,11 +14,12 @@ File structure:
         - February: 433-510
             - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197642-00432?usePUB=true&_phsrc=GZs20&pId=213781
             - some January from 433-434 (double saved 433 and 444 for separate foldeders, will be encoding them separately)
-        -March: 508-
+        -March: 508-585
             - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197642-00507?usePUB=true&_phsrc=GZs20&pId=213781
             - some Februar from 508-510 (Duplicates saved)
-        - April: 
-            - Start: 
+        - April: 583-
+            - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197642-00582
+            - some March from 583-585
         - May: 
         - June:
         - July: 
