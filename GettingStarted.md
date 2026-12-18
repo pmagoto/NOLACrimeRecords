@@ -11,7 +11,45 @@ File structure:
     - 1885
         - January: pages 359-434
             - some February from 433-434
-        Febraruary: 433-
+        - February: 433-510
+            - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197642-00432?usePUB=true&_phsrc=GZs20&pId=213781
             - some January from 433-434 (double saved 433 and 444 for separate foldeders, will be encoding them separately)
+        -March: 508-
+            - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197642-00507?usePUB=true&_phsrc=GZs20&pId=213781
+            - some Februar from 508-510 (Duplicates saved)
+        - April: 
+            - Start: 
+        - May: 
+        - June:
+        - July: 
+        - August: 
+        - September: 
+        - October:
+        - November: 
+        - December: 
     - 1907
+        - January:
+        - February: 
+        - March: 
+        - April: 
+        - May: 
+        - June:
+        - July: 
+        - August: 
+        - September: 
+        - October:
+        - November: 
+        - December: 
     - 1919
+        - January:
+        - February: 
+        - March: 
+        - April: 
+        - May: 
+        - June:
+        - July: 
+        - August: 
+        - September: 
+        - October:
+        - November: 
+        - December: 
