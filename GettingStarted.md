@@ -1,12 +1,14 @@
 Link to General Page for aresst records: https://www.ancestry.com/search/collections/62385 
 - "Wm Ehlers in New Orleans, Louisiana, U.S., New Orleans Police Department Arrest Books, 1881-1931" 
+    - Arrest Books (Roll 0709), August 19, 1884 - September 1, 1885
+    - NEXT ONE? ^
 - 898 Pages 
 - Years to Collect (2 years befre, the middle, and 2 years after the district)
     - 1885
     - 1907
     - 1919
 1885 start page 359/898: https://www.ancestry.com/imageviewer/collections/62385/images/i3197642-00358?usePUB=true&_phsrc=GZs20&pId=213781
-File structure: 
+** File structure: **
 - PDFs:
     - 1885
         - January: pages 359-434
@@ -20,10 +22,18 @@ File structure:
         - April: 583-
             - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197642-00582
             - some March from 583-585
-        - May: 
-        - June:
-        - July: 
-        - August: 
+        - May: 648-710
+            - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197642-00647 
+            - soem March on 648. 
+        - June: 709-770
+            - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197642-00708
+            - some May on 709-710 
+        - July: 769- 833
+            - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197642-00768 
+            - 769-770 deplicated from June.
+        - August: 833- 
+            - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197642-00832
+            - 833 dupliated for July
         - September: 
         - October:
         - November: 
