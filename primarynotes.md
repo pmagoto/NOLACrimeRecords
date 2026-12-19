@@ -5,7 +5,7 @@ Link to General Page for aresst records: https://www.ancestry.com/search/collect
     - Arrest Books (Roll 0710), September 2, 1885 - November 30, 1886
         - Starts in September 
 - 898 Pages 
-- Years to Collect (2 years befre, the middle, and 2 years after the district)
+- Years to Collect (2 years before, the middle, and 2 years after the district)
     - 1885
     - 1907
     - 1919
@@ -53,6 +53,8 @@ Link to General Page for aresst records: https://www.ancestry.com/search/collect
             - January 1886 starts here: https://www.ancestry.com/imageviewer/collections/62385/images/i3197643-00235?usePUB=true&_phsrc=GZs29 (pg 236) 
     - 1907
         - January:
+            - vaguely here? Got locked out again 
+                - https://www.ancestry.com/imageviewer/collections/62385/images/i3197728-00307?pId=610600 
         - February: 
         - March: 
         - April: 
