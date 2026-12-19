@@ -1,0 +1,73 @@
+Link to General Page for aresst records: https://www.ancestry.com/search/collections/62385 
+- "Wm Ehlers in New Orleans, Louisiana, U.S., New Orleans Police Department Arrest Books, 1881-1931" 
+    - Arrest Books (Roll 0709), August 19, 1884 - September 1, 1885
+        -January-First few pages of September
+    - Arrest Books (Roll 0710), September 2, 1885 - November 30, 1886
+        - Starts in September
+- 898 Pages 
+- Years to Collect (2 years befre, the middle, and 2 years after the district)
+    - 1885
+    - 1907
+    - 1919
+1885 start page 359/898: https://www.ancestry.com/imageviewer/collections/62385/images/i3197642-00358?usePUB=true&_phsrc=GZs20&pId=213781
+** File structure: **
+- PDFs:
+    - 1885
+        - January: pages 359-434
+            - some February from 433-434
+        - February: 433-510
+            - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197642-00432?usePUB=true&_phsrc=GZs20&pId=213781
+            - some January from 433-434 (double saved 433 and 444 for separate foldeders, will be encoding them separately)
+        -March: 508-585
+            - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197642-00507?usePUB=true&_phsrc=GZs20&pId=213781
+            - some Februar from 508-510 (Duplicates saved)
+        - April: 583-
+            - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197642-00582
+            - some March from 583-585
+        - May: 648-710
+            - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197642-00647 
+            - soem March on 648. 
+        - June: 709-770
+            - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197642-00708
+            - some May on 709-710 
+        - July: 769- 833
+            - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197642-00768 
+            - 769-770 deplicated from June.
+        - August: 833-895
+            - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197642-00832
+            - 833 dupliated for July
+        - September: 892-
+            - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197642-00891
+            - Pages 892-895 are duplicates
+            - New roll starts on page 3 newest roll
+                - https://www.ancestry.com/imageviewer/collections/62385/images/i3197643-00002
+            -got timed out on page 21 noooo !!!
+        - October:
+        - November: 
+        - December: 
+    - 1907
+        - January:
+        - February: 
+        - March: 
+        - April: 
+        - May: 
+        - June:
+        - July: 
+        - August: 
+        - September: 
+        - October:
+        - November: 
+        - December: 
+    - 1919
+        - January:
+        - February: 
+        - March: 
+        - April: 
+        - May: 
+        - June:
+        - July: 
+        - August: 
+        - September: 
+        - October:
+        - November: 
+        - December: 
