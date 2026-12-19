@@ -44,10 +44,10 @@ Link to General Page for aresst records: https://www.ancestry.com/search/collect
         - October: 57-116
             - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197643-00056?usePUB=true&_phsrc=GZs29 
             - 57-60 duplicated in September 
-        - November: 115-
+        - November: 115-177
             - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197643-00114?usePUB=true&_phsrc=GZs29
             - 115-116 duplicated in October
-        - December: 172
+        - December: 172-238
             - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197643-00171?usePUB=true&_phsrc=GZs29 
             - 172-177 duplicated into Novemeber
             - January 1886 starts here: https://www.ancestry.com/imageviewer/collections/62385/images/i3197643-00235?usePUB=true&_phsrc=GZs29 (pg 236) 
