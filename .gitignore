@@ -1,6 +1,9 @@
 # PDF source files
 pdfs/
 
+# images folder needs to be ignored
+images/
+
 # macOS Finder metadata
 .DS_Store
 
