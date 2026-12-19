@@ -38,17 +38,18 @@ Link to General Page for aresst records: https://www.ancestry.com/search/collect
             - 833 dupliated for July
         - September: 892-60
             - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197642-00891
-            - Pages 892-895 are duplicates
+            - Pages 892-895 are duplicates for August.
             - New roll starts on page 3 newest roll
                 - https://www.ancestry.com/imageviewer/collections/62385/images/i3197643-00002
-            - got timed out on page 21 noooo !!!
         - October: 57-116
             - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197643-00056?usePUB=true&_phsrc=GZs29 
-            - 57-60 duplicated in september. 
+            - 57-60 duplicated in September 
         - November: 115-
             - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197643-00114?usePUB=true&_phsrc=GZs29
             - 115-116 duplicated in October
-        - December: 
+        - December: 172
+            - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197643-00171?usePUB=true&_phsrc=GZs29 
+            - 172-177 duplicated into Novemeber
     - 1907
         - January:
         - February: 
