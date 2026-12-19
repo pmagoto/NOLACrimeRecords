@@ -3,7 +3,7 @@ Link to General Page for aresst records: https://www.ancestry.com/search/collect
     - Arrest Books (Roll 0709), August 19, 1884 - September 1, 1885
         -January-First few pages of September
     - Arrest Books (Roll 0710), September 2, 1885 - November 30, 1886
-        - Starts in September
+        - Starts in September 
 - 898 Pages 
 - Years to Collect (2 years befre, the middle, and 2 years after the district)
     - 1885
@@ -36,14 +36,18 @@ Link to General Page for aresst records: https://www.ancestry.com/search/collect
         - August: 833-895
             - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197642-00832
             - 833 dupliated for July
-        - September: 892-
+        - September: 892-60
             - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197642-00891
             - Pages 892-895 are duplicates
             - New roll starts on page 3 newest roll
                 - https://www.ancestry.com/imageviewer/collections/62385/images/i3197643-00002
-            -got timed out on page 21 noooo !!!
-        - October:
-        - November: 
+            - got timed out on page 21 noooo !!!
+        - October: 57-116
+            - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197643-00056?usePUB=true&_phsrc=GZs29 
+            - 57-60 duplicated in september. 
+        - November: 115-
+            - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197643-00114?usePUB=true&_phsrc=GZs29
+            - 115-116 duplicated in October
         - December: 
     - 1907
         - January:
