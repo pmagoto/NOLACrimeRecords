@@ -40,7 +40,8 @@ Link to General Page for aresst records: https://www.ancestry.com/search/collect
             - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197642-00891
             - Pages 892-895 are duplicates
             - New roll starts on page 3 newest roll
-            -got timed out on page 21 noooo
+                - https://www.ancestry.com/imageviewer/collections/62385/images/i3197643-00002
+            -got timed out on page 21 noooo !!!
         - October:
         - November: 
         - December: 
