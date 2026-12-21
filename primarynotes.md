@@ -4,6 +4,7 @@ Link to General Page for aresst records: https://www.ancestry.com/search/collect
         -January-First few pages of September
     - Arrest Books (Roll 0710), September 2, 1885 - November 30, 1886
         - Starts in September 
+    - Arrest Books (Roll 0807), December 9, 1906 - January 24, 1907 
 - 898 Pages 
 - Years to Collect (2 years before, the middle, and 2 years after the district)
     - 1885
@@ -39,7 +40,7 @@ Link to General Page for aresst records: https://www.ancestry.com/search/collect
         - September: 892-60
             - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197642-00891
             - Pages 892-895 are duplicates for August.
-            - New roll starts on page 3 newest roll
+            - New roll starts on page 3 newest roll (Roll 710)
                 - https://www.ancestry.com/imageviewer/collections/62385/images/i3197643-00002
         - October: 57-116
             - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197643-00056?usePUB=true&_phsrc=GZs29 
@@ -51,10 +52,9 @@ Link to General Page for aresst records: https://www.ancestry.com/search/collect
             - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197643-00171?usePUB=true&_phsrc=GZs29 
             - 172-177 duplicated into Novemeber
             - January 1886 starts here: https://www.ancestry.com/imageviewer/collections/62385/images/i3197643-00235?usePUB=true&_phsrc=GZs29 (pg 236) 
-    - 1907
-        - January:
-            - vaguely here? Got locked out again 
-                - https://www.ancestry.com/imageviewer/collections/62385/images/i3197728-00307?pId=610600 
+    - 1907 (Over 8 Rolls of Appoximately 600 pages a piece...)
+        - January: 
+            - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197728-00312?usePUB=true&_phsrc=GZs32&pId=611019
         - February: 
         - March: 
         - April: 
