@@ -9,8 +9,8 @@ Link to General Page for aresst records: https://www.ancestry.com/search/collect
     - Arrest Books (Roll 0809), March 13, 1907 - May 1, 1907 
 - 898 Pages 
 - Years to Collect (2 years before, the middle, and 2 years after the district)
-    - 1885
-    - 1907
+    - 1885 (done)
+    - 1907 (in progress)
     - 1919
 1885 start page 359/898: https://www.ancestry.com/imageviewer/collections/62385/images/i3197642-00358?usePUB=true&_phsrc=GZs20&pId=213781
 ** File structure: **
