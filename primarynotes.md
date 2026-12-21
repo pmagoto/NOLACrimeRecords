@@ -53,10 +53,12 @@ Link to General Page for aresst records: https://www.ancestry.com/search/collect
             - 172-177 duplicated into Novemeber
             - January 1886 starts here: https://www.ancestry.com/imageviewer/collections/62385/images/i3197643-00235?usePUB=true&_phsrc=GZs29 (pg 236) 
     - 1907 (Over 8 Rolls of Appoximately 600 pages a piece...)
-        - January: 
+        - January: roll 807- pg 303 and roll 808 thorugh page 100
             - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197728-00312?usePUB=true&_phsrc=GZs32&pId=611019
-        - February: 
+        - February: roll 808 pg 101-473
+            - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197729-00100?usePUB=true&_phsrc=GZs32&pId=611019
         - March: 
+            - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197729-00473?pId=614057 
         - April: 
         - May: 
         - June:
