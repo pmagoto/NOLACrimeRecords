@@ -7,6 +7,7 @@ Link to General Page for aresst records: https://www.ancestry.com/search/collect
     - Arrest Books (Roll 0807), December 9, 1906 - January 24, 1907 
     - Arrest Books (Roll 0808), January 24, 1907 - March 13, 1907
     - Arrest Books (Roll 0809), March 13, 1907 - May 1, 1907 
+    - Arrest Books (Roll 0810), May 2, 1907 - June 21, 1907
 - 898 Pages 
 - Years to Collect (2 years before, the middle, and 2 years after the district)
     - 1885 (done)
@@ -62,10 +63,12 @@ Link to General Page for aresst records: https://www.ancestry.com/search/collect
         - March: 100-637 and 2-235
             - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197729-00473?pId=614057 
             - second half: https://www.ancestry.com/imageviewer/collections/62385/images/i3197730-00001?pId=614057 
-        - April: 235
+        - April: 235-610
             - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197730-00234?pId=617420 
             - Locked out: https://www.ancestry.com/imageviewer/collections/62385/images/i3197730-00370 
         - May: 
+            - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197730-00609?usePUB=true&_phsrc=GZs39&pId=618258
+            - Finish: https://www.ancestry.com/imageviewer/collections/62385/images/i3197731-00000?usePUB=true&_phsrc=GZs39&pId=618258 
         - June:
         - July: 
         - August: 
@@ -86,3 +89,6 @@ Link to General Page for aresst records: https://www.ancestry.com/search/collect
         - October:
         - November: 
         - December: 
+
+ORDINANCES TO LOOK UP:
+- 
