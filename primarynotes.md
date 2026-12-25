@@ -25,12 +25,12 @@ Link to General Page for aresst records: https://www.ancestry.com/search/collect
         -March: 508-585
             - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197642-00507?usePUB=true&_phsrc=GZs20&pId=213781
             - some Februar from 508-510 (Duplicates saved)
-        - April: 583-
+        - April: 583-648
             - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197642-00582
             - some March from 583-585
         - May: 648-710
             - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197642-00647 
-            - soem March on 648. 
+            - soem April on 648. 
         - June: 709-770
             - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197642-00708
             - some May on 709-710 
@@ -58,17 +58,18 @@ Link to General Page for aresst records: https://www.ancestry.com/search/collect
     - 1907 (Over 8 Rolls of Appoximately 600 pages a piece...)
         - January: roll 807- pg 303 and roll 808 thorugh page 100
             - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197728-00312?usePUB=true&_phsrc=GZs32&pId=611019
-        - February: roll 808 pg 101-473
+        - February: roll 808 pgs 101-473
             - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197729-00100?usePUB=true&_phsrc=GZs32&pId=611019
-        - March: 100-637 and 2-235
+        - March: Roll 808- pgs 473-637 and Roll 809- pgs 2-235
             - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197729-00473?pId=614057 
             - second half: https://www.ancestry.com/imageviewer/collections/62385/images/i3197730-00001?pId=614057 
-        - April: 235-610
+        - April: Roll 809- pgs 235-610
             - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197730-00234?pId=617420 
             - Locked out: https://www.ancestry.com/imageviewer/collections/62385/images/i3197730-00370 
-        - May: 
+        - May: Rolls 809 and 810 _
             - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197730-00609?usePUB=true&_phsrc=GZs39&pId=618258
             - Finish: https://www.ancestry.com/imageviewer/collections/62385/images/i3197731-00000?usePUB=true&_phsrc=GZs39&pId=618258 
+            - Cut off: https://www.ancestry.com/imageviewer/collections/62385/images/i3197731-00308
         - June:
         - July: 
         - August: 
