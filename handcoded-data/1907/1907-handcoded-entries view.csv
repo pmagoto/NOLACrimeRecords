@@ -1,0 +1,148 @@
+﻿record_id,Ledger Number,Ancestry Page Number,Roll Number,Notes,Precinct,people,Residence,race,Sex,Age,Nationality,Occupation,Married or Single,Read and Write,Complaint as written,crime standardized,Place,Address,Complainant,Officer Making Arrest,Date of Arrest,Time Arrested,Deposition of Case
+1,405,314,807,,1st,Max Melma,no home,w,male,25,Ireland,Sailor,single,yes,"Drunk, dis the peace, Biting and Maiming Geo. Dougherty, #632 Camp","drunk,biting and maiming,disturbing the peace",Poydras + St Charles,,,Chas Roy,1/1/1907,02:00,25 or 30 Day
+2,405,314,807,,1st,Oliver Graff,336 S Rampart,w,male,34,US,Laborer,single,yes,"Drunk, dis Peace and using obscene language","drunk,disturbing the peace,obscene language",Poydras + St Charles,,,Chas Roy,1/1/1907,02:00,15 or 30 Day 
+3,405,314,807,,1st,David Watterson,No Home,w,male,55,US,Lawyer,single,yes,"Drunk, Dis Peace
+","drunk,disturbing the peace",Poydras + St Charles,,,Chas Roy,1/1/1907,02:00,15 or 30 Day 
+4,405,314,807,,1st,Thos H McGinty,Bay St Louis,w,male,49,US,Laborer,single,yes,"Drunk, Dis Peace","drunk,disturbing the peace",Poydras + St Charles,,,Chas Roy,1/1/1907,02:00,15 or 30 Day 
+5,405,314,807,,1st,Peter Martin,Bay St Louis,w,male,56,US,Laborer,single,yes,"Drunk, Dis Peace","drunk,disturbing the peace",Poydras + St Charles,,,Chas Roy,1/1/1907,02:00,15 or 30 Day 
+6,405,314,807,,1st,John Wagner,817 Jackson,w,male,25,US,Laborer,single,yes,Drunk Dis Peace and Malicious Mi-chief ,"drunk,disturbing the peace,malicious mischeif",Tulane Ave + Dryades,,,Corpl John M Dunn,1/1/1907,02:00,Bond
+7,405,314,807,,1st,Geo Jackson,920 Lafayette,c,male,26,US,Laborer,single,yes,"Viol Ord 4362 and S
+Numbers: 14362 OR 4362 ",violate ordinance 4362, 1008 Gravier OR S 1008 Gravier,,,Jos Sharp,1/1/1907,02:45,Bond
+8,405,314,807,,1st,Robert Thomas,1018 Erato,w,male,19,US,Boier Maker,single,yes,Drunk Dis the Peace and using obscene language and malicious mischeif ,"drunk,disturbing the peace,obscene language,malicious mischeif",Poydras + St. Chalres,,,Chas Roy,1/1/1907,02:45,Bond
+9,406,315,807,,2nd,Willie Newsom,1120 Howard ,c,male,19,US,,single,no,Dis Peace Carrying Conceal Weapon loaded revolver,"disturbing the peace,weapon",Dryades Market,,,"Emanuel Fernandez,Martin P Schieb",1/1/1907,01:45,5 or 30 Days
+10,406,315,807,,2nd,Lawrence Azamone,1823 St Anthony ,c,male,25,US,Carpenter,married,yes,Interfering with officers in discharging their duty,interfering with law,Dryades Market,,,"Emanuel Fernandez,Martin P Schieb",1/1/1907,01:45,Bond
+11,406,315,807,,2nd,Alice Delcourdeux,1222 St Andrew,c,female,25,US,Servant,single,yes,Interfering with officers in discharging their duty,interfering with law,Dryades Market,,,"Emanuel Fernandez,Martin P Schieb",1/1/1907,01:45,Bond
+12,406,315,807,,2nd,Peter Prosper,2313 6th St,c,male,18,US,Laborer,single,yes,Riot Race,race riot,Dryades Market,,,"Corpl John M Dunn,Martin P Schieb,Emanuel Fernandez,Lawrence Mendel",1/1/1907,02:35,15 or 30 Day 
+13,406,315,807,,2nd,John Thompson,2726 Washington,c,male,17,US,Laborer,single,yes,Riot Race,race riot,Dryades Market,,,"Corpl John M Dunn,Martin P Schieb,Emanuel Fernandez,Lawrence Mendel",1/1/1907,02:35,Bond
+14,406,315,807,,2nd,Andrew Robertson,1817 Philip,c,male,17,US,Laborer,single,yes,Riot Race,race riot,Dryades Market,,,"Corpl John M Dunn,Martin P Schieb,Emanuel Fernandez,Lawrence Mendel",1/1/1907,02:35,15 or 30 Day 
+15,406,315,807,,2nd,Leon Gray,2222 Howard,c,male,28,US,Laborer,married,yes,Riot Race,race riot,Dryades Market,,,"Corpl John M Dunn,Martin P Schieb,Emanuel Fernandez,Lawrence Mendel",1/1/1907,02:35,Bond
+16,406,315,807,,2nd,Edw Haudley,2221 St Andrew,c,male,19,US,Laborer,single,yes,Riot Race,race riot,Dryades Market,,,"Corpl John M Dunn,Martin P Schieb,Emanuel Fernandez,Lawrence Mendel",1/1/1907,02:35,15 or 30 Day 
+17,406,315,807,,2nd,Willie Parter,2617 6th St,c,male,26,US,Laborer,single,yes,Riot Race,race riot,Dryades Market,,,"Corpl John M Dunn,Martin P Schieb,Emanuel Fernandez,Lawrence Mendel",1/1/1907,02:35,15 or 30 Day 
+18,410,319,807,,3rd,Isaac Jacobs,1620 Burgundy,c,male,47,US,Laborer,single,yes,"Discharging firearms
+",discharging firearm within city limits,Burgundy and Toulhouse,,,Conrad Schmidt,1/1/1907,00:15,25 or 30 Day
+19,410,319,807,,3rd,Jno Herman,Pleasant + Laurel,w,male,44,US,Laborer,single,yes,Dist Peace ,disturbing the peace,Burgundy + Canal,,,"Jno Nickolaus,Martin Corragan",1/1/1907,00:50,Dis
+20,410,319,807,,3rd,Wm Enyard,602 Julia,w,male,29,US,Clerk,single,yes,Dist Peace,disturbing the peace,Burgundy + Canal,,,"Jno Nickolaus,Martin Corragan",1/1/1907,00:50,5 or 30 Day
+21,410,319,807,,3rd,Hy Monroe,2418 Urquhart,w,male,41,US,Laborer,single,yes,Drunk Malicious mischief,"drunk,malicious mischeif",Rampart + Canal,,,"Sup Leon Roux,Notale",1/1/1907,00:50,2.50 or 30 Day
+22,410,319,807,,3rd,Geo Gowland,719 Camp,w,male,30,US,Farmer,single,yes,"Interfering
+",interfering with law,Burgundy + Canal,,,Jno Nickolaus,1/1/1907,00:50,2.50 or 30 Day
+23,410,319,807,,3rd,Emmit Logon,4204 Rampart,w,male,21,US,Oiler,single,yes,Dist Peace,disturbing the peace,Canal + Dauphine,,,"Jno Lucas,Ant Scott",1/1/1907,00:00,Dis
+24,410,319,807,,3rd,Arthur Martin,331 Dauphine,w,male,17,US,Clerk,single,yes,"Dist Peace
+",disturbing the peace,Canal + Dauphine,,,"Jno Lucas,Ant Scott",1/1/1907,00:00,Dis
+25,410,319,807,,3rd,Jno Lindsey,Toulouse + Chartres,w,male,42,US,Laborer,single,yes,Drunk,drunk,Canal + Chartres,,,August Frese,1/1/1907,00:40,Dis
+26,410,319,807,,3rd,Louis Deneve,2405 Chartres ,w,male,18,US,US,single,yes,Drunk dis Peace,"drunk,disturbing the peace",Royal + Canal,,,"Felix Vauquelin,Geo Douglass",1/1/1907,00:40,Dis
+27,410,319,807,,3rd,Jno Casses,Philip + Tchoupitoulas,w,male,50,US,US,single,yes,Drunk,drunk,Roya + Canal,,,Chas Hyde,1/1/1907,00:40,Dis
+28,410,319,807,,3rd,Geo Clayton,1327 Ann,w,male,21,US,Clerk,single,yes,"Dis Peace
+",disturbing the peace,Royal + Canal,,,"Felix Vauquelin,Geo Douglass",1/1/1907,00:40,Dis
+29,410,319,807,,3rd,Robt Hunt,1934 Cypress,w,male,27,US,RR Man,single,yes,fights dis peace,"fighting,disturbing the peace",Canal + Burgundy,,,"Martin Corragan,Jno Mckolows",1/1/1907,00:50,5 or 30 Day
+30,410,319,807,,3rd,Barnet Anderson,3626 Carrolton Ave,w,male,30,US,mechanic,single,yes,fights dis peace,"fighting,disturbing the peace",Canal + Burgundy,,,"Martin Corragan,Jno Mckolows",1/1/1907,00:50,5 or 30 Day
+32,410,319,807,,3rd,Jantz Hampoon,1926 Common,w,male,23,US,Laborer,single,yes,"Dist Peace
+",disturbing the peace,Canal + Burgundy,,,"Martin Corragan,Jno Mckolows",1/1/1907,00:50,15 or 30 Day 
+33,410,319,807,,3rd,Pap Jones,none,w,male,32,US,Laborer,single,yes,Dist peace,disturbing the peace,Canal + Rampart,,,"Roux,Sup Leon Roux,Nat Rina",1/1/1907,00:50,Dis
+34,410,319,807,,3rd,Jno Cantwell,none,w,male,28,US,Laborer,single,yes,"Loitering + [?]
+",loitering,C house + Ex Alley,,,Jno Lucas,1/1/1907,01:00,10 or 30 Days
+35,410,319,807,,3rd,Andy Sconodely,none,w,male,30,US,Laborer,single,yes,Loitering + [?],loitering,C house + Ex Alley,,,Jno Lucas,1/1/1907,01:00,10 or 30 Days
+36,410,319,807,,3rd,Tad Williams,none,w,male,21,US,Laborer,single,yes,Loitering + [?],loitering,C house + Ex Alley,,,Jno Lucas,1/1/1907,01:00,10 or 30 Days
+37,411,320,807,,3rd,Wm Klim,1410 Canal,w,male,28,US,Clerk,single,yes,"Drunk
+",drunk,C house + Ex Alley,,,Jno Bofell,1/1/1907,01:00,Dis
+38,411,320,807,,3rd,Tom Collins,1072 Julia,w,male,18,US,Clerk,single,yes,Drunk,drunk,C House + Ex Alley,,,Jno Lucas,1/1/1907,01:00,Dis
+39,411,320,807,,3rd,Stephen Pike,1719 Second,w,male,23,US,Clerk,single,yes,Reviling + Ob language,"obscene language,riviling",Rampart + Canal,,,"Sup Leon Roux,Nat Rina",1/1/1907,01:00,Bond
+40,411,320,807,,3rd,Thos Mills,Commercial Hotel,w,male,20,US,Clerk,single,yes,Interferring,interfering with law,Rampart + Canal,,,"Sup Leon Roux,Nat Rina",1/1/1907,01:00,Bond
+41,411,320,807,,3rd,Henry Williams,1962 Milan,w,male,24,US,Clerk,single,yes,"Drunk
+",drunk,Royal + Canal,,,Jno Bofell,1/1/1907,01:30,Dis
+42,411,320,807,,3rd,Leon Cutterto,1900 Burgundy,w,male,19,US,butcher,single,yes,"Drunk
+",drunk,Royal + Canal,,,Jno Bofell,1/1/1907,01:30,Dis
+43,411,320,807,,3rd,Jae Clark,1604 Simpson,w,male,21,US,Newsboy,single,yes,"Drunk
+",drunk,Royal + Canal,,,,1/1/1907,01:30,Dis
+44,411,320,807,,3rd,Wm Kreyder,121 S Claiborne,w,male,46,US,Engineer,single,yes,Dis Peace,disturbing the peace,Royal + Canal,,,Natale Arena,1/1/1907,01:30,Dis
+45,411,320,807,,3rd,Vinet Hagenar,816 St Ann,w,male,21,US,Clerk,single,yes,"Drunk
+",drunk,Rampart + Canal,,,Corpl Jos H Johnson,1/1/1907,03:00,Dis
+46,411,320,807,,3rd,Robert Lee,no home ,w,male,60,US,Laborer,single,yes,"Drunk
+",drunk,Ex Alley + C House,,,Sup Paul Gonzales,1/1/1907,03:30,Dis
+48,411,320,807,,3rd,Henry Mallard,Jefferson + Parrish,w,male,65,US,Laborer,married,yes,"Drunk
+",drunk,Canal + Rampart,,,Sup Leon Roux,1/1/1907,04:50,Dis
+49,411,320,807,,3rd,Joseph Whitman,541 St Andrew,w,male,25,US,Laborer,single,yes,Drunk,drunk,Canal + Rampart,,,Sup Leon Roux,1/1/1907,04:50,Dis
+50,411,320,807,,3rd,John Wolcett,3051 Magazine,w,male,22,US,Clerk,single,yes,Drunk,drunk,Canal + Rampart,,,Sup Leon Roux,1/1/1907,04:50,Dis
+51,411,320,807,,3rd,John Alexander,Rampart + Common,c,male,26,US,Porter,single,yes,dist Peace reviling,"disturbing the peace,riviling",Rampart + Bienville,,,Jno Lucas,1/1/1907,04:50,10 or 30 Days
+52,411,320,807,,3rd,Henry Aucoin,435 Ursulines,c,male,36,US,Laborer,single,yes,dist Peace reviling,"disturbing the peace,riviling",Rampart + Bienville,,,Jno Lucas,1/1/1907,04:50,10 or 60 Day
+47,412,321,807,,4th,Tim Thompson,Orleans + Miro,c,male,16,US,Driver,single,yes,"Drunk
+",drunk,Bienville + Villere,,,"Wm hessel,Jno F Peret",1/1/1907,01:30,Dis
+53,412,321,807,,4th,Harrietta Scheffer,Villere + [?] ,c,female,23,US,Prostitute,single,no,"Drunk
+",drunk,Orleans + Villere,,,"Jno P Boyle,J G Gailhard,Geo Jacob",1/1/1907,00:50,Dis
+54,412,321,807,,4th,Albert Wagner,925 Royal,w,male,28,US,Bartender,single,yes,"Drunk
+",drunk,C House + Franklin,,,Jno Lucas,1/1/1907,03:05,Dis
+55,412,321,807,,4th,Bessie Lewis,1010 St Ann,c,female,19,US,Washer,single,yes,Dist Peace,disturbing the peace,St Ann + Villere,,,"Jno Benney,Wm Ress",1/1/1907,03:45,2.50 or 30 Day
+56,412,321,807,,4th,Gabrielle Soloman,1836 St Louis,c,female,23,US,housekeeper,married,yes,Dist Peace,disturbing the peace,St Ann + Villere,,,"Jno Benney,Wm Ress",1/1/1907,03:45,2.50 or 30 Day
+57,413,322,807,,4th,Antonia Tavers,SS ,c,male,23,Portugal,Sailor,single,yes,Fight D Peace,"fighting,disturbing the peace",Franklin + C House,,,"Adam Miller,Geo Jacobs,W G Sethod",1/1/1907,03:45,5 or 30 Day
+58,413,322,807,,4th,Stella Baptiste,215 Franklin,c,female,21,US,Prostitute,single,no,Fight D Peace,"fighting,disturbing the peace",Franklin + C House,,,"Adam Miller,Geo Jacobs,W G Sethod",1/1/1907,03:45,5 or 30 Day
+59,413,322,807,,4th,Henry Beuney,527 St Ann,w,male,23,US,Clerk,single,yes,Drunk,drunk,Franklin + C House,,,"Adam Miller,Geo Jacobs,W G Sethod",1/1/1907,03:45,Dis
+60,413,322,807,,4th,Oscar Brewer,1210 Ant,w,male,19,US,Clerk,single,yes,Interfering with Police,interfering with law,Franklin + C House,,,Jno Lucas,1/1/1907,03:45,Bond
+61,414,323,807,,5th,Jacob Thompson,1209 N Peters,w,male,26,US,Helper,single,yes,"Discharging city fire arms in city limits
+",discharging firearm within city limits,Frenchmen + Burgundy,,,"Pvt Watchman,Anthony Bettencourt",1/1/1907,01:15,Bond
+62,414,323,807,,5th,George Schleisman,Congress + Urquhart,w,male,26,US,Laborer,single,yes,"dist the peace, use obscene language and reviling police","discharging firearm within city limits,obscene language,riviling",Independence + Rampart,,,"Gustave Alberts,Richard Garcia",1/1/1907,01:20,Bond
+63,414,323,807,,5th,Peter Blass,2265 Villere,w,female,22,US,Laborer,single,yes,Drunk,drunk,Chartres + Frenchmen,,,"Anthony Bettencourt,Pvt Watchman,Michael Sanovich",1/1/1907,01:45,Dis
+65,416,325,807,,7th,Numa J Laforgne,615 Berlin St,w,male,50,US,Tinner,married,yes,"Drunk
+",drunk,Berlin + Magazine,,,"Albert Girand,Jno Roder",1/1/1907,02:30,Dis
+66,416,325,807,,7th,John Sullivan,no home,w,male,35,US,Sailor,married,yes,"Drunk
+",drunk,Berlin + Magazine,,,"Albert Girand,Jno Roder",1/1/1907,02:50,Dis
+67,1,332,807,,1st,Sam Newenberg,1009 Giod St,w,male,42,US,Peddler,married,yes,Refusing to stop a Vehicle when ???,?,Grand + S Rampart St,,,Jarred Rankin,1/1/1907,09:40,Dis
+68,1,332,807,,1st,John Martin,No Home,w,male,38,US,Laborer,single,yes,"Drunk
+",drunk,Poydras + Dryades,,,Bry S McKee,1/1/1907,11:30,Dis
+69,1,332,807,,1st,Bessie Hough,NO Home,w,female,70,US,None,single,yes,"Drunk
+",drunk,Gasquette + Villere St,,,Geo E Smith,1/1/1907,13:40,Dis
+70,1,332,807,,1st,Willie Young,No Home,w,male,31,US,Laborer,single,yes,Drunk and Dist Peace,"drunk,disturbing the peace",Common + S Rampart,,,"Littleton,Wm Kennedy",1/1/1907,13:40,Dis
+71,1,332,807,,1st,Robert Sauvage,930 ,w,male,24,US,Cook,single,yes,"Fight and Dist Peace
+","fighting,disturbing the peace",St Charles + Canal,,,George J Cassin,1/1/1907,14:40,5 or 20 Days
+72,1,332,807,,1st,Elijah Reynolds,2543 Perdido,c,male,27,US,Shoeblack,married,yes,"Fight and Dist Peace
+","fighting,disturbing the peace",St Charles + Canal,,,George J Cassin,1/1/1907,14:40,5 or 20 Days
+73,1,332,807,,1st,Guy J Bells,No home here,w,male,30,US,Salesman,married,yes,"Drunk
+",drunk,Common + St Charles,,,George J Cassin,1/1/1907,16:10,Dis
+74,1,332,807,,1st,Walter Brody,1219 Washington Ave,w,male,32,US,Clerk,married,yes,"Drunk
+",drunk,St Charles + Common,,,Geo W Kennedy,1/1/1907,16:30,Dis
+75,1,332,807,,1st,Fernando Belle,Family Hospital,w,male,30,Spain,Laborer,single,yes,"Drunk + Exposing his person
+","drunk,nudity",Tulane + Rampart,,,Wm Kennedy,1/1/1907,19:40,Dis
+76,1,332,807,,1st,Mrs M Kerigan,1833 Melpomene,w,female,48,US,housekeeper,single,yes,"Drunk
+",drunk,Station,,,Emile Anerine,1/1/1907,20:30,Dis
+77,1,332,807,,1st,Harry Ennick,Dauphine + Royal,w,male,31,US,Laborer,single,yes,Vio Ord 1436 D + S (Dangerous and Suspicious) ,violate ordinance 1436,Baronne + Canal,,Pearl Gillet (927 Iberville) ,Joseph Reggis,1/2/1907,00:30,Dis
+78,2,333,807,,2nd,Charles Weber,1510 Dryades,c,male,23,US,Laborer,single,yes,Vio Ord 13974 Loitering + Carrying Concealed Weapon Steel Knuckle,"violate ordinance 13974,loitering,weapon",Dryades + Terpsichore,,,"Corpl John M Dunn,Lawrence Mendel,Emanuel Fernandez",1/1/1907,03:00,Bond
+79,2,333,807,,2nd,R C Callahan,1023 Dryades,w,male,23,US,RR Man,single,yes,"Drunk
+",drunk,Union Depot,,,Jor Murphy,1/1/1907,09:00,Dis
+80,2,333,807,,2nd,Max Doleman,Gravier + Conti,c,male,35,US,Laborer,single,yes,"Drunk
+",drunk,Annunciation Square,,,David Croall,1/1/1907,11:45,2.50 or 30 Day
+81,2,333,807,,2nd,Henry Stetchman,St Joseph + Camp,w,male,32,US,Tinsmith,m,yes,"Drunk
+",drunk,Dryades + Market,,,"Corpl John M Dunn,Louis Percival",1/1/1907,15:05,Dis
+82,2,333,807,,2nd,Gus Williams,No Hone,c,male,43,US,Laborer,single,yes,"Drunk
+",drunk,Dryades + Market,,,"Anthony Sonya,Louis Percival",1/1/1907,18:00,Dis
+83,2,333,807,,2nd,Chas A Daunnett,Joseph + 1st Precinct,w,male,52,Ys,None,single,yes,"Drunk
+",drunk,Richard + St Thomas,,,Theo Cragh,1/1/1907,19:00,Dis
+84,2,333,807,,2nd,Walter Anspacher,217 N Clairborne,b,male,15,US,None,single,yes,"Dist Peace, Carrying Conceal Weapon, Loaded Neeton Bull Dog","drunk,disturbing the peace,weapon",Rampart + Crato,,,Emanuel Fernandez,1/1/1907,20:50,Dis
+85,2,333,807,,2nd,Joseph McGlim,1519 Race,w,male,21,US,Laborer,single,yes,Drunk,drunk,Terpsichore + Chippewa,,,Martin P Schieb,1/2/1907,02:30,Dis
+86,2,333,807,,2nd,Edward Eastwood,1028 S Rampart,w,male,22,US,Clerk,single,yes,"Drunk, Dist Peace and #782 Rel Reviliying the Police premises of malicious mischeif
+","drunk,disturbing the peace,malicious mischeif",1028 S Rampart,,Mrs J O Madden at 1028 S Rampart,"Thomas Bourgeois,Henry Joshua,Emanuel Fernandez",1/3/1907,02:50,Bond
+87,,334,807,,3rd,Henry Gross,825 Bourbon,w,male,21,US,Laborer,single,yes,"Drunk
+",drunk,Ex Alley + Canal,,,Geo Cassian,1/1/1907,02:20,Bond
+88,,334,807,,3rd,Henry Sanderlin,,w,male,40,US,Engineer,single,yes,"Drunk + Dist Peace
+","drunk,disturbing the peace",Rampart + Toulouse,,,Edw J Roach,1/1/1907,15:35,Dis
+89,,334,807,,3rd,Wm Murphy,none,w,male,60,US,Laborer,single,yes,Drunk,drunk,Toulouse  + Chartres,,,Wm C Deatt,1/1/1907,15:35,Dis
+90,,334,807,,3rd,Albert Gardener,none,w,male,39,US,Laborer,single,yes,"Petty Larceny
+",larceny ,Royal + Banacho,,Isidor Angelo at 619 Hospotal,Jos Riley,1/1/1907,17:30,Bond
+91,,334,807,,3rd,IPW,,w,male,40,US,Clerk,single,yes,"Drun
+",drunk,Canal + Dauphine,,,Thos Shea,1/1/1907,18:00,Dis
+92,,334,807,,3rd,Mamie Dean,non,w,female,45,US,None,single,yes,"Drunk
+",drunk,Toulhouse + Dauphine,,,Corpl Hy Frenchase,1/1/1907,18:25,Dis
+93,,334,807,,3rd,Richard Mesrette,1517 Louisa,w,male,49,US,Clerk,married,yes,"Drunk
+",drunk,Canal + Royal,,,Jno Bofell,1/1/1907,20:20,Dis
+94,,334,807,,3rd,Frank Haas,707 Gen Joy Car,w,male,50,US,Carpenter,married,yes,Drunk and Exp Persons,"drunk,nudity",Canal + Royal,,,Sup Paul Gonzales,1/1/1907,20:45,Bond
+95,,334,807,,3rd,Eugene Mourel,121 Ivierno,w,male,25,US,Collector,single,yes,Drunk Dist Peace,"drunk,disturbing the peace",Canal + Royal,,,Sup Paul Gonzales,1/1/1907,20:45,Bond
+96,,334,807,,3rd,George Roberson,no Home,w,male,30,US,Laborer,single,yes,"Drunk
+",drunk,Rampart + Canal,,,Sup Leon Roux,1/1/1907,20:45,Dis
+97,,334,807,,3rd,Wm Hogan,no Home,w,male,37,US,Candy Maker,single,yes,Drunk,drunk,,,,Sup Leon Roux,1/1/1907,20:45,Dis
+98,,334,807,,3rd,Laura Brown,925 Toulhouse,c,female,19,US,Prostitute,single,yes,13974 Loitering Escaped Parish Prison,"violate ordinance 13974,loitering,escaped prison",Toulouse + Burgundy,,,Corpl Jos H Johnson,1/1/1907,20:45,50 or 60 Days
+99,,334,807,,3rd,Joseph Skaro,818 Ely Fields,w,male,27,US,Laborer,single,yes,"Drunk Dist Peace Malicious Mischief
+","drunk,disturbing the peace,malicious mischeif",Canal + Royal,,,Sup Paul Gonzales,1/1/1907,21:00,25 or 60 Days
+100,,334,807,,3rd,Thomas Logan,"Heather, Bardello",w,male,50,US,Laborer,single,yes,"Drunk
+",drunk,St Louis + Chartres,,,Theo Marcello,1/1/1907,21:20,Dis
+101,,334,807,,3rd,Phillip Martinez,"Baratanero, LA",w,male,43,US,Fisherman,single,yes,"Drunk
+",drunk,Burgundy + St Ann,,,Chris Hunes,1/1/1907,22:00,Dis
+102,,334,807,,3rd,Thomas Ryan,No Home Store?,w,male,35,US,Clerk,single,yes,"Drunk
+",drunk,Royal + Chouse,,,Wm P Fluge,1/1/1907,22:00,Dis
+103,,334,807,,3rd,Cleo Fitzsimmons,No Home,w,female,38,US,Cook,single,yes,Habitual Drunk,drunk,Jefferson + Chartres,,,"Pvt Watchman,August Frese",1/1/1907,22:00,Dis
