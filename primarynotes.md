@@ -65,12 +65,10 @@ Link to General Page for aresst records: https://www.ancestry.com/search/collect
             - second half: https://www.ancestry.com/imageviewer/collections/62385/images/i3197730-00001?pId=614057 
         - April: Roll 809- pgs 235-610
             - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197730-00234?pId=617420 
-            - Locked out: https://www.ancestry.com/imageviewer/collections/62385/images/i3197730-00370 
         - May: Rolls 809 and 810 _
             - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197730-00609?usePUB=true&_phsrc=GZs39&pId=618258
-            - Finish: https://www.ancestry.com/imageviewer/collections/62385/images/i3197731-00000?usePUB=true&_phsrc=GZs39&pId=618258 
-            - Cut off: https://www.ancestry.com/imageviewer/collections/62385/images/i3197731-00308
         - June:
+            - Start: https://www.ancestry.com/imageviewer/collections/62385/images/i3197731-00372?pId=621376 
         - July: 
         - August: 
         - September: 
